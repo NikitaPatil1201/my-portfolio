@@ -1,0 +1,376 @@
+/* Gradient Utilities & Animations - Reusable Components */
+
+/* ========================================
+   GRADIENT COLOR SYSTEM
+   ======================================== */
+
+:root {
+    /* Primary Gradient Colors */
+    --gradient-1-start: #1E40AF;
+    --gradient-1-mid: #3B82F6;
+    --gradient-1-end: #2563EB;
+    
+    --gradient-2-start: #8B5CF6;
+    --gradient-2-mid: #7C3AED;
+    --gradient-2-end: #6D28D9;
+    
+    --gradient-3-start: #10B981;
+    --gradient-3-mid: #059669;
+    --gradient-3-end: #047857;
+    
+    --gradient-4-start: #F59E0B;
+    --gradient-4-mid: #D97706;
+    --gradient-4-end: #B45309;
+    
+    /* Generated Gradients */
+    --gradient-primary: linear-gradient(135deg, var(--gradient-1-start), var(--gradient-1-mid), var(--gradient-1-end));
+    --gradient-secondary: linear-gradient(135deg, var(--gradient-2-start), var(--gradient-2-mid), var(--gradient-2-end));
+    --gradient-accent: linear-gradient(135deg, var(--gradient-3-start), var(--gradient-3-mid), var(--gradient-3-end));
+    --gradient-warm: linear-gradient(135deg, var(--gradient-4-start), var(--gradient-4-mid), var(--gradient-4-end));
+    
+    /* Animation Variables */
+    --animation-fast: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --animation-smooth: 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --animation-bounce: 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* ========================================
+   REUSABLE GRADIENT CLASSES
+   ======================================== */
+
+/* Background Gradients */
+.bg-gradient-primary {
+    background: var(--gradient-primary);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.bg-gradient-animated {
+    background: var(--gradient-primary);
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease-in-out infinite;
+}
+
+@keyframes gradientShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+/* Text Gradients */
+.text-gradient-primary {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+    position: relative;
+}
+
+.text-gradient-primary::before {
+    content: attr(data-text);
+    position: absolute;
+    background: var(--gradient-secondary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    z-index: -1;
+}
+
+/* Button Gradients */
+.btn-gradient {
+    position: relative;
+    background: var(--gradient-primary);
+    color: #FFFFFF;
+    border: none;
+    overflow: hidden;
+    transition: all var(--animation-smooth);
+    cursor: pointer;
+}
+
+.btn-gradient::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--gradient-secondary);
+    transition: transform var(--animation-smooth);
+    z-index: 1;
+}
+
+.btn-gradient:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.3);
+}
+
+.btn-gradient:hover::before {
+    transform: translateX(100%);
+}
+
+/* Card Gradients */
+.card-gradient {
+    background: var(--gradient-primary);
+    border: 2px solid transparent;
+    background-clip: padding-box;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-gradient::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: var(--gradient-secondary);
+    border-radius: inherit;
+    z-index: -1;
+}
+
+.card-gradient:hover {
+    transform: translateY(-4px) scale(1.01);
+    box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2);
+}
+
+/* Border Gradients */
+.border-gradient {
+    position: relative;
+    background: var(--gradient-primary);
+    padding: 2px;
+    background-clip: padding-box;
+    border-radius: 12px;
+}
+
+.border-gradient::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--bg-primary);
+    border-radius: 10px;
+    z-index: -1;
+}
+
+/* ========================================
+   ANIMATION CLASSES
+   ======================================== */
+
+/* Entrance Animations */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp var(--animation-smooth) forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.scale-in {
+    opacity: 0;
+    transform: scale(0.8);
+    animation: scaleIn var(--animation-smooth) forwards;
+}
+
+@keyframes scaleIn {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.slide-in-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: slideInLeft var(--animation-smooth) forwards;
+}
+
+@keyframes slideInLeft {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Hover Animations */
+.gradient-hover {
+    background-size: 200% 200%;
+    background-position: 100% 100%;
+    transition: all var(--animation-smooth);
+}
+
+.gradient-hover:hover {
+    background-position: 0% 0%;
+}
+
+.gradient-glow {
+    transition: all var(--animation-smooth);
+}
+
+.gradient-glow:hover {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+    transform: translateY(-1px);
+}
+
+.gradient-pulse {
+    animation: gradientPulse 2s ease-in-out infinite;
+}
+
+@keyframes gradientPulse {
+    0%, 100% { 
+        background: var(--gradient-primary);
+        transform: scale(1);
+    }
+    50% { 
+        background: var(--gradient-secondary);
+        transform: scale(1.05);
+    }
+}
+
+/* Micro-interactions */
+.gradient-shimmer {
+    position: relative;
+    overflow: hidden;
+}
+
+.gradient-shimmer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.3) 50%,
+        transparent 100%
+    );
+    animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+/* Focus Animations */
+.gradient-focus {
+    position: relative;
+    transition: all var(--animation-smooth);
+}
+
+.gradient-focus:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+    transform: scale(1.02);
+}
+
+.gradient-focus::after {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    background: var(--gradient-accent);
+    border-radius: 8px;
+    animation: focusRing 2s ease-in-out infinite;
+    z-index: -1;
+}
+
+@keyframes focusRing {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+}
+
+/* ========================================
+   SIZE VARIANTS
+   ======================================== */
+
+.btn-gradient-sm { 
+    padding: 0.5rem 1rem; 
+    font-size: 0.875rem; 
+    border-radius: 8px; 
+}
+
+.btn-gradient-md { 
+    padding: 0.75rem 1.5rem; 
+    font-size: 1rem; 
+    border-radius: 12px; 
+}
+
+.btn-gradient-lg { 
+    padding: 1rem 2rem; 
+    font-size: 1.125rem; 
+    border-radius: 16px; 
+}
+
+.btn-gradient-xl { 
+    padding: 1.25rem 2.5rem; 
+    font-size: 1.25rem; 
+    border-radius: 20px; 
+}
+
+/* ========================================
+   RESPONSIVE CONSIDERATIONS
+   ======================================== */
+
+@media (max-width: 768px) {
+    .gradient-hover {
+        background-size: 150% 150%;
+    }
+    
+    .gradient-glow:hover {
+        box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
+    }
+}
+
+@media (max-width: 480px) {
+    .btn-gradient {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.875rem;
+    }
+    
+    .gradient-shimmer::before {
+        animation-duration: 1.5s;
+    }
+}
+
+/* ========================================
+   PERFORMANCE OPTIMIZATIONS
+   ======================================== */
+
+/* Hardware Acceleration */
+.gradient-optimized {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    will-change: transform, background, opacity;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    .gradient-animated {
+        animation: none;
+    }
+    
+    .gradient-hover {
+        transition: none;
+    }
+    
+    .gradient-pulse {
+        animation: none;
+    }
+    
+    .gradient-shimmer::before {
+        animation: none;
+    }
+}

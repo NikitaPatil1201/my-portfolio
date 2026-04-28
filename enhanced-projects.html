@@ -1,0 +1,55 @@
+<!-- Enhanced Featured Projects Section with External Images -->
+<section id="projects" class="section section-alt">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Case studies of impactful solutions I've built</p>
+        </div>
+        
+        <!-- Enhanced Projects Grid -->
+        <div class="projects-grid" id="projects-container">
+            <!-- Projects will be dynamically loaded by JavaScript -->
+        </div>
+        
+        <!-- Loading State -->
+        <div class="projects-loading" id="projects-loading" style="display: none;">
+            <div class="loading-spinner"></div>
+            <p>Loading amazing projects...</p>
+        </div>
+    </div>
+</section>
+
+<!-- Enhanced Project Card Template -->
+<template id="project-card-template">
+    <article class="project-card" tabindex="0" role="article">
+        <div class="project-image" id="project-image-container">
+            <!-- Image will be loaded here -->
+        </div>
+        <div class="project-content">
+            <h3 class="project-title" id="project-title"></h3>
+            <p class="project-description" id="project-description"></p>
+            <div class="project-tags" id="project-tags"></div>
+            <div class="project-links" id="project-links">
+                <a href="#" class="project-link" id="github-link" target="_blank" rel="noopener noreferrer" aria-label="View source code on GitHub">
+                    <span class="link-icon">🔗</span>
+                    <span class="link-text">GitHub</span>
+                </a>
+                <a href="#" class="project-link" id="demo-link" target="_blank" rel="noopener noreferrer" aria-label="View live demo">
+                    <span class="link-icon">🚀</span>
+                    <span class="link-text">Live Demo</span>
+                </a>
+                <a href="#" class="project-link" id="case-study-link" aria-label="View detailed case study">
+                    <span class="link-icon">📊</span>
+                    <span class="link-text">Case Study</span>
+                </a>
+            </div>
+        </div>
+    </article>
+</template>
+
+<!-- CSS for Enhanced Projects -->
+<link rel="stylesheet" href="enhanced-projects.css">
+
+<!-- JavaScript for Enhanced Projects -->
+<script src="image-loader.js"></script>
+<script src="enhanced-projects.js"></script>

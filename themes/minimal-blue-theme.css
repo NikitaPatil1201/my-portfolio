@@ -1,0 +1,255 @@
+/* Minimal Elegant Blue Theme - Premium Professional Design */
+
+/* ========================================
+   THEME 1: MINIMAL ELEGANT BLUE
+   ======================================== */
+
+[data-theme="minimal-blue"] {
+    /* Color Palette - Minimal Elegant Blue */
+    --bg-primary: #F8FAFC;           /* Soft light gray */
+    --bg-secondary: #FFFFFF;          /* Pure white cards */
+    --bg-tertiary: #F1F5F9;          /* Light gray for surfaces */
+    --bg-accent: #F8FAFC;           /* Background for accents */
+    
+    --surface-primary: #FFFFFF;         /* White card surfaces */
+    --surface-secondary: #F8FAFC;       /* Light gray surfaces */
+    --surface-tertiary: #F1F5F9;      /* Tertiary surfaces */
+    --surface-overlay: rgba(37, 99, 235, 0.05); /* Blue overlay */
+    
+    /* Text Colors */
+    --text-primary: #0F172A;         /* Deep navy */
+    --text-secondary: #64748B;       /* Slate gray */
+    --text-tertiary: #475569;       /* Muted slate */
+    --text-muted: #94A3B8;          /* Light slate */
+    --text-disabled: #CBD5E1;        /* Disabled text */
+    
+    /* Accent Colors */
+    --accent-primary: #2563EB;        /* Royal blue */
+    --accent-primary-hover: #1D4ED8;   /* Darker royal blue */
+    --accent-primary-active: #1E40AF;  /* Active royal blue */
+    --accent-secondary: #4F46E5;      /* Soft indigo */
+    --accent-secondary-hover: #4338CA; /* Darker indigo */
+    --accent-tertiary: #3B82F6;     /* Bright blue */
+    --accent-tertiary-hover: #2563EB; /* Royal blue */
+    
+    /* Border Colors */
+    --border-primary: #E2E8F0;        /* Soft subtle gray */
+    --border-secondary: #CBD5E1;       /* Lighter gray */
+    --border-tertiary: #F1F5F9;       /* Surface borders */
+    --border-accent: #2563EB;         /* Royal blue borders */
+    --border-focus: #3B82F6;          /* Bright blue focus */
+    
+    /* Shadow Colors */
+    --shadow-sm: 0 1px 2px 0 rgba(37, 99, 235, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(37, 99, 235, 0.08), 0 2px 4px -1px rgba(37, 99, 235, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(37, 99, 235, 0.1), 0 4px 6px -2px rgba(37, 99, 235, 0.08);
+    --shadow-xl: 0 20px 25px -5px rgba(37, 99, 235, 0.12), 0 10px 10px -5px rgba(37, 99, 235, 0.1);
+    --shadow-2xl: 0 25px 50px -12px rgba(37, 99, 235, 0.15);
+    --shadow-blue: 0 8px 32px rgba(37, 99, 235, 0.08);
+    
+    /* Gradient Colors */
+    --gradient-primary: linear-gradient(135deg, #2563EB 0%, #1D4ED8 50%, #1E40AF 100%);
+    --gradient-secondary: linear-gradient(135deg, #4F46E5 0%, #4338CA 50%, #3730A3 100%);
+    --gradient-tertiary: linear-gradient(135deg, #3B82F6 0%, #2563EB 50%, #1D4ED8 100%);
+    --gradient-surface: linear-gradient(135deg, rgba(37, 99, 235, 0.02) 0%, rgba(37, 99, 235, 0.01) 100%);
+    --gradient-text: linear-gradient(135deg, #0F172A 0%, #2563EB 50%, #4F46E5 100%);
+    
+    /* Status Colors */
+    --success: #10B981;
+    --success-hover: #059669;
+    --warning: #F59E0B;
+    --warning-hover: #D97706;
+    --error: #EF4444;
+    --error-hover: #DC2626;
+    --info: #3B82F6;
+    --info-hover: #2563EB;
+}
+
+/* ========================================
+   COMPONENT STYLING - MINIMAL BLUE
+   ======================================== */
+
+/* Navigation Bar */
+[data-theme="minimal-blue"] .navbar {
+    background: rgba(248, 250, 252, 0.95) !important;
+    backdrop-filter: blur(20px) saturate(180%);
+    border-bottom: 1px solid var(--border-primary) !important;
+    box-shadow: 0 4px 20px rgba(37, 99, 235, 0.08) !important;
+}
+
+[data-theme="minimal-blue"] .nav-link {
+    color: var(--text-secondary) !important;
+    font-weight: 500;
+}
+
+[data-theme="minimal-blue"] .nav-link:hover,
+[data-theme="minimal-blue"] .nav-link.active {
+    color: var(--accent-primary) !important;
+    background: var(--surface-overlay) !important;
+}
+
+[data-theme="minimal-blue"] .nav-link::after {
+    background: var(--gradient-primary) !important;
+}
+
+[data-theme="minimal-blue"] .theme-btn {
+    background: rgba(37, 99, 235, 0.1) !important;
+    border: 1px solid var(--accent-primary) !important;
+    color: var(--accent-primary) !important;
+}
+
+[data-theme="minimal-blue"] .theme-btn:hover {
+    background: var(--accent-primary) !important;
+    color: var(--bg-primary) !important;
+    box-shadow: var(--shadow-blue) !important;
+}
+
+/* Hero Section */
+[data-theme="minimal-blue"] .hero {
+    background: linear-gradient(135deg, 
+        var(--bg-primary) 0%, 
+        var(--bg-tertiary) 50%, 
+        var(--bg-secondary) 100%) !important;
+}
+
+[data-theme="minimal-blue"] .hero-title {
+    background: var(--gradient-text) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    text-shadow: 0 2px 4px rgba(37, 99, 235, 0.1) !important;
+}
+
+[data-theme="minimal-blue"] .hero-subtitle {
+    color: var(--accent-primary) !important;
+    font-weight: 600;
+}
+
+[data-theme="minimal-blue"] .hero-description {
+    color: var(--text-secondary) !important;
+    line-height: 1.7;
+}
+
+/* Cards & Components */
+[data-theme="minimal-blue"] .project-card,
+[data-theme="minimal-blue"] .skill-card,
+[data-theme="minimal-blue"] .timeline-content {
+    background: var(--surface-primary) !important;
+    border: 1px solid var(--border-primary) !important;
+    box-shadow: var(--shadow-md) !important;
+}
+
+[data-theme="minimal-blue"] .project-card:hover {
+    border-color: var(--accent-primary) !important;
+    box-shadow: var(--shadow-lg) !important;
+    transform: translateY(-4px);
+}
+
+[data-theme="minimal-blue"] .project-tag {
+    color: var(--accent-primary) !important;
+    border-color: var(--accent-primary) !important;
+    background: rgba(37, 99, 235, 0.05) !important;
+}
+
+[data-theme="minimal-blue"] .project-card:hover .project-tag {
+    background: var(--accent-primary) !important;
+    color: var(--bg-primary) !important;
+}
+
+/* Buttons */
+[data-theme="minimal-blue"] .btn-primary {
+    background: var(--gradient-primary) !important;
+    color: var(--bg-primary) !important;
+    border: 1px solid transparent !important;
+    box-shadow: var(--shadow-md) !important;
+    font-weight: 600;
+}
+
+[data-theme="minimal-blue"] .btn-primary:hover {
+    background: var(--gradient-secondary) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+    box-shadow: var(--shadow-lg) !important;
+}
+
+[data-theme="minimal-blue"] .btn-secondary {
+    background: var(--bg-primary) !important;
+    color: var(--accent-primary) !important;
+    border: 1px solid var(--accent-primary) !important;
+    font-weight: 500;
+}
+
+[data-theme="minimal-blue"] .btn-secondary:hover {
+    background: var(--accent-primary) !important;
+    color: var(--bg-primary) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+}
+
+/* Stats */
+[data-theme="minimal-blue"] .stat-number {
+    color: var(--accent-primary) !important;
+}
+
+[data-theme="minimal-blue"] .stat-label {
+    color: var(--text-secondary) !important;
+}
+
+/* Social Links */
+[data-theme="minimal-blue"] .social-link {
+    background: var(--surface-overlay) !important;
+    border: 1px solid var(--accent-primary) !important;
+    color: var(--accent-primary) !important;
+}
+
+[data-theme="minimal-blue"] .social-link:hover {
+    background: var(--accent-primary) !important;
+    color: var(--bg-primary) !important;
+    box-shadow: var(--shadow-blue) !important;
+}
+
+/* Form Elements */
+[data-theme="minimal-blue"] .form-input,
+[data-theme="minimal-blue"] .form-textarea {
+    background: var(--surface-primary) !important;
+    border: 1px solid var(--border-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+[data-theme="minimal-blue"] .form-input:focus,
+[data-theme="minimal-blue"] .form-textarea:focus {
+    border-color: var(--accent-primary) !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1) !important;
+}
+
+/* Sections */
+[data-theme="minimal-blue"] .section {
+    background: var(--bg-primary) !important;
+}
+
+[data-theme="minimal-blue"] .section-alt {
+    background: var(--bg-tertiary) !important;
+}
+
+/* Focus States */
+[data-theme="minimal-blue"] .nav-link:focus,
+[data-theme="minimal-blue"] .btn:focus,
+[data-theme="minimal-blue"] .theme-btn:focus,
+[data-theme="minimal-blue"] .social-link:focus,
+[data-theme="minimal-blue"] .form-input:focus,
+[data-theme="minimal-blue"] .form-textarea:focus {
+    outline: 2px solid var(--accent-primary) !important;
+    outline-offset: 2px !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    [data-theme="minimal-blue"] {
+        --shadow-blue: 0 4px 16px rgba(37, 99, 235, 0.06);
+    }
+}
+
+@media (max-width: 480px) {
+    [data-theme="minimal-blue"] {
+        --gradient-primary: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+        --gradient-text: linear-gradient(135deg, #0F172A 0%, #2563EB 100%);
+    }
+}

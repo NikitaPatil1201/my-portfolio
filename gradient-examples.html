@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Examples - Implementation Guide</title>
+    
+    <!-- Include gradient utilities -->
+    <link rel="stylesheet" href="gradient-utilities.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 2rem;
+            background: #1a1a2e;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .example-section {
+            margin-bottom: 3rem;
+        }
+        
+        .example-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .example-card {
+            background: #2d3748;
+            border-radius: 12px;
+            padding: 2rem;
+            border: 1px solid #444;
+        }
+        
+        .code-block {
+            background: #1e1e2e;
+            border-radius: 8px;
+            padding: 1rem;
+            margin: 1rem 0;
+            overflow-x: auto;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Gradient Implementation Examples</h1>
+        
+        <!-- Background Examples -->
+        <section class="example-section">
+            <h2>Background Gradients</h2>
+            <div class="example-grid">
+                <div class="example-card">
+                    <h3>Static Gradient Background</h3>
+                    <div class="bg-gradient-primary" style="height: 200px; border-radius: 8px;"></div>
+                    <div class="code-block">
+                        &lt;div class="bg-gradient-primary"&gt;&lt;/div&gt;
+                    </div>
+                </div>
+                
+                <div class="example-card">
+                    <h3>Animated Gradient Background</h3>
+                    <div class="bg-gradient-animated" style="height: 200px; border-radius: 8px;"></div>
+                    <div class="code-block">
+                        &lt;div class="bg-gradient-animated"&gt;&lt;/div&gt;
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Button Examples -->
+        <section class="example-section">
+            <h2>Gradient Buttons</h2>
+            <div class="example-grid">
+                <div class="example-card">
+                    <h3>Primary Gradient Button</h3>
+                    <button class="btn-gradient">Get Started</button>
+                    <div class="code-block">
+                        &lt;button class="btn-gradient"&gt;Get Started&lt;/button&gt;
+                    </div>
+                </div>
+                
+                <div class="example-card">
+                    <h3>Gradient Button with Hover Effect</h3>
+                    <button class="btn-gradient gradient-hover">Hover Me</button>
+                    <div class="code-block">
+                        &lt;button class="btn-gradient gradient-hover"&gt;Hover Me&lt;/button&gt;
+                    </div>
+                </div>
+                
+                <div class="example-card">
+                    <h3>Gradient Button Sizes</h3>
+                    <div style="display: flex; gap: 1rem; align-items: center;">
+                        <button class="btn-gradient btn-gradient-sm">Small</button>
+                        <button class="btn-gradient btn-gradient-md">Medium</button>
+                        <button class="btn-gradient btn-gradient-lg">Large</button>
+                    </div>
+                    <div class="code-block">
+                        &lt;button class="btn-gradient btn-gradient-sm"&gt;Small&lt;/button&gt;
+                        &lt;button class="btn-gradient btn-gradient-md"&gt;Medium&lt;/button&gt;
+                        &lt;button class="btn-gradient btn-gradient-lg"&gt;Large&lt;/button&gt;
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Card Examples -->
+        <section class="example-section">
+            <h2>Gradient Cards</h2>
+            <div class="example-grid">
+                <div class="example-card">
+                    <h3>Gradient Border Card</h3>
+                    <div class="card-gradient" style="height: 200px;">
+                        <h4>Premium Design</h4>
+                        <p>Beautiful gradient borders with smooth hover effects.</p>
+                    </div>
+                    <div class="code-block">
+                        &lt;div class="card-gradient"&gt;
+                            &lt;h4&gt;Premium Design&lt;/h4&gt;
+                            &lt;p&gt;Beautiful gradient borders with smooth hover effects.&lt;/p&gt;
+                        &lt;/div&gt;
+                    </div>
+                </div>
+                
+                <div class="example-card">
+                    <h3>Gradient Background Card</h3>
+                    <div class="card-gradient-bg" style="height: 200px;">
+                        <h4>Modern Aesthetics</h4>
+                        <p>Stunning gradient backgrounds with glass effects.</p>
+                    </div>
+                    <div class="code-block">
+                        &lt;div class="card-gradient-bg"&gt;
+                            &lt;h4&gt;Modern Aesthetics&lt;/h4&gt;
+                            &lt;p&gt;Stunning gradient backgrounds with glass effects.&lt;/p&gt;
+                        &lt;/div&gt;
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Text Examples -->
+        <section class="example-section">
+            <h2>Gradient Typography</h2>
+            <div class="example-grid">
+                <div class="example-card">
+                    <h3>Gradient Text Header</h3>
+                    <h1 class="text-gradient-primary" data-text="Premium Gradient Design">Beautiful Typography</h1>
+                    <div class="code-block">
+                        &lt;h1 class="text-gradient-primary" data-text="Premium Gradient Design"&gt;Beautiful Typography&lt;/h1&gt;
+                    </div>
+                </div>
+                
+                <div class="example-card">
+                    <h3>Animated Gradient Text</h3>
+                    <h1 class="text-gradient-primary gradient-pulse">Animated Text</h1>
+                    <div class="code-block">
+                        &lt;h1 class="text-gradient-primary gradient-pulse"&gt;Animated Text&lt;/h1&gt;
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Animation Examples -->
+        <section class="example-section">
+            <h2>Gradient Animations</h2>
+            <div class="example-grid">
+                <div class="example-card">
+                    <h3>Shimmer Effect</h3>
+                    <div class="gradient-shimmer" style="height: 100px; border-radius: 8px; position: relative;">
+                        <div style="padding: 1rem;">
+                            <p>Shimmer loading effect...</p>
+                        </div>
+                    </div>
+                    <div class="code-block">
+                        &lt;div class="gradient-shimmer"&gt;
+                            &lt;div&gt;Content here...&lt;/div&gt;
+                        &lt;/div&gt;
+                    </div>
+                </div>
+                
+                <div class="example-card">
+                    <h3>Focus Ring Animation</h3>
+                    <button class="gradient-focus">Focus Me</button>
+                    <div class="code-block">
+                        &lt;button class="gradient-focus"&gt;Focus Me&lt;/button&gt;
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <script>
+        // Add interactive demonstrations
+        document.addEventListener('DOMContentLoaded', () => {
+            // Demonstrate hover effects
+            const buttons = document.querySelectorAll('.btn-gradient');
+            buttons.forEach(btn => {
+                btn.addEventListener('mouseenter', () => {
+                    btn.style.transform = 'translateY(-2px) scale(1.02)';
+                });
+                
+                btn.addEventListener('mouseleave', () => {
+                    btn.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+            
+            // Demonstrate focus effects
+            const focusBtn = document.querySelector('.gradient-focus');
+            focusBtn?.addEventListener('focus', () => {
+                console.log('Focus ring animation activated');
+            });
+        });
+    </script>
+</body>
+</html>

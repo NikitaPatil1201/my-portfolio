@@ -1,0 +1,308 @@
+/* Purple Theme - Complete Color Palette & Theming System */
+
+/* ========================================
+   1. COLOR PALETTE DEFINITION
+   ======================================== */
+
+:root {
+    /* Primary Purple Colors */
+    --purple-50: #F5F3FF;
+    --purple-100: #EDE9FE;
+    --purple-200: #DDD6FE;
+    --purple-300: #C4B5FD;
+    --purple-400: #A78BFA;
+    --purple-500: #8B5CF6;  /* Primary Purple */
+    --purple-600: #7C3AED;  /* Primary Dark */
+    --purple-700: #6D28D9;  /* Primary Darker */
+    --purple-800: #5B21B6;  /* Deep Purple */
+    --purple-900: #4C1D95;  /* Deepest Purple */
+    
+    /* Secondary Purple Accents */
+    --purple-indigo: #6366F1;
+    --purple-violet: #8B5CF6;
+    --purple-fuchsia: #D946EF;
+    --purple-pink: #EC4899;
+    
+    /* Background Colors */
+    --bg-primary: #0F0F23;        /* Deep charcoal with purple tint */
+    --bg-secondary: #1A1A3E;      /* Lighter purple-tinted charcoal */
+    --bg-tertiary: #2D2D5E;       /* Purple surface */
+    --bg-accent: #3A3A6E;         /* Light purple surface */
+    --bg-elevated: #4A4A7E;       /* Elevated surface */
+    
+    /* Surface Colors */
+    --surface-primary: #1E1E3F;   /* Main surface */
+    --surface-secondary: #252547; /* Secondary surface */
+    --surface-tertiary: #2D2D5E;  /* Tertiary surface */
+    --surface-overlay: rgba(139, 92, 246, 0.1); /* Purple overlay */
+    
+    /* Text Colors */
+    --text-primary: #F8FAFC;       /* Main text - near white */
+    --text-secondary: #E2E8F0;     /* Secondary text */
+    --text-tertiary: #CBD5E1;      /* Tertiary text */
+    --text-muted: #94A3B8;         /* Muted text */
+    --text-disabled: #64748B;      /* Disabled text */
+    
+    /* Accent Colors */
+    --accent-primary: #8B5CF6;    /* Main accent purple */
+    --accent-primary-hover: #7C3AED; /* Hover state */
+    --accent-primary-active: #6D28D9; /* Active state */
+    --accent-secondary: #D946EF;   /* Secondary accent (fuchsia) */
+    --accent-secondary-hover: #C026D3; /* Secondary hover */
+    --accent-tertiary: #6366F1;    /* Tertiary accent (indigo) */
+    --accent-tertiary-hover: #4F46E5; /* Tertiary hover */
+    
+    /* Border Colors */
+    --border-primary: #3A3A6E;     /* Main border */
+    --border-secondary: #4A4A7E;   /* Secondary border */
+    --border-tertiary: #5A5A8E;    /* Tertiary border */
+    --border-accent: #8B5CF6;      /* Accent border */
+    --border-focus: #A78BFA;       /* Focus border */
+    
+    /* Shadow Colors */
+    --shadow-sm: 0 1px 2px 0 rgba(139, 92, 246, 0.1);
+    --shadow-md: 0 4px 6px -1px rgba(139, 92, 246, 0.15), 0 2px 4px -1px rgba(139, 92, 246, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(139, 92, 246, 0.2), 0 4px 6px -2px rgba(139, 92, 246, 0.15);
+    --shadow-xl: 0 20px 25px -5px rgba(139, 92, 246, 0.25), 0 10px 10px -5px rgba(139, 92, 246, 0.2);
+    --shadow-2xl: 0 25px 50px -12px rgba(139, 92, 246, 0.3);
+    --shadow-purple: 0 8px 32px rgba(139, 92, 246, 0.15);
+    
+    /* Gradient Colors */
+    --gradient-primary: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 50%, #6D28D9 100%);
+    --gradient-secondary: linear-gradient(135deg, #D946EF 0%, #C026D3 50%, #A21CAF 100%);
+    --gradient-tertiary: linear-gradient(135deg, #6366F1 0%, #4F46E5 50%, #4338CA 100%);
+    --gradient-surface: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(124, 58, 237, 0.05) 100%);
+    --gradient-text: linear-gradient(135deg, #F8FAFC 0%, #8B5CF6 50%, #D946EF 100%);
+    
+    /* Status Colors */
+    --success: #10B981;
+    --success-hover: #059669;
+    --warning: #F59E0B;
+    --warning-hover: #D97706;
+    --error: #EF4444;
+    --error-hover: #DC2626;
+    --info: #3B82F6;
+    --info-hover: #2563EB;
+}
+
+/* ========================================
+   2. THEME APPLICATION
+   ======================================== */
+
+/* Apply Purple Theme */
+[data-theme="purple"] {
+    /* Override all green variables with purple equivalents */
+    --green-primary: var(--accent-primary);
+    --green-hover: var(--accent-primary-hover);
+    --green-light: var(--accent-secondary);
+    --green-accent: var(--accent-tertiary);
+    --green-shadow: rgba(139, 92, 246, 0.3);
+    
+    /* Background overrides */
+    --gray-bg-primary: var(--bg-primary);
+    --gray-bg-secondary: var(--bg-secondary);
+    --gray-bg-tertiary: var(--bg-tertiary);
+    --gray-border: var(--border-primary);
+    --gray-text-primary: var(--text-primary);
+    --gray-text-secondary: var(--text-secondary);
+    --gray-text-muted: var(--text-muted);
+    
+    /* Button overrides */
+    --btn-primary-bg: var(--gradient-primary);
+    --btn-primary-hover: var(--gradient-primary);
+    --btn-secondary-bg: var(--accent-secondary);
+    --btn-secondary-hover: var(--accent-secondary-hover);
+    --btn-text-primary: var(--text-primary);
+    --btn-text-secondary: var(--text-primary);
+}
+
+/* ========================================
+   3. COMPONENT STYLING
+   ======================================== */
+
+/* Navigation Bar */
+.navbar {
+    background: linear-gradient(135deg, 
+        var(--bg-primary) 0%, 
+        rgba(139, 92, 246, 0.1) 100%) !important;
+    border-bottom: 2px solid var(--accent-primary) !important;
+    box-shadow: var(--shadow-md) !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--accent-primary) !important;
+    background: var(--surface-overlay) !important;
+}
+
+.nav-link::after {
+    background: var(--gradient-primary) !important;
+}
+
+.theme-btn {
+    background: rgba(139, 92, 246, 0.2) !important;
+    border: 2px solid var(--accent-primary) !important;
+    color: var(--accent-primary) !important;
+}
+
+.theme-btn:hover {
+    background: var(--accent-primary) !important;
+    color: var(--text-primary) !important;
+    box-shadow: var(--shadow-purple) !important;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, 
+        var(--bg-primary) 0%, 
+        var(--bg-secondary) 50%, 
+        var(--bg-tertiary) 100%) !important;
+}
+
+.hero-title {
+    background: var(--gradient-text) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    text-shadow: 0 2px 4px rgba(139, 92, 246, 0.3) !important;
+}
+
+.hero-subtitle {
+    color: var(--accent-primary) !important;
+    text-shadow: 0 1px 2px rgba(139, 92, 246, 0.2) !important;
+}
+
+.hero-description {
+    color: var(--text-secondary) !important;
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--gradient-primary) !important;
+    color: var(--text-primary) !important;
+    box-shadow: var(--shadow-purple) !important;
+    border: 2px solid transparent !important;
+}
+
+.btn-primary:hover {
+    background: var(--gradient-primary) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+    box-shadow: var(--shadow-lg) !important;
+}
+
+.btn-secondary {
+    background: var(--accent-secondary) !important;
+    color: var(--text-primary) !important;
+    border: 2px solid var(--accent-secondary) !important;
+}
+
+.btn-secondary:hover {
+    background: var(--accent-secondary-hover) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+    border-color: var(--accent-primary) !important;
+}
+
+/* Stats */
+.stat-number {
+    color: var(--accent-primary) !important;
+    text-shadow: 0 1px 2px rgba(139, 92, 246, 0.3) !important;
+}
+
+.stat-label {
+    color: var(--text-secondary) !important;
+}
+
+/* Social Links */
+.social-link {
+    background: var(--surface-overlay) !important;
+    border: 2px solid var(--accent-primary) !important;
+    color: var(--accent-primary) !important;
+}
+
+.social-link:hover {
+    background: var(--accent-primary) !important;
+    color: var(--text-primary) !important;
+    box-shadow: var(--shadow-purple) !important;
+}
+
+/* Cards & Components */
+.project-card:hover {
+    border-color: var(--accent-primary) !important;
+    box-shadow: var(--shadow-purple) !important;
+}
+
+.project-tag {
+    color: var(--accent-primary) !important;
+    border-color: var(--accent-primary) !important;
+}
+
+.project-card:hover .project-tag {
+    background: var(--accent-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+.skill-progress {
+    background: var(--gradient-primary) !important;
+}
+
+.timeline-marker {
+    background: var(--accent-primary) !important;
+    box-shadow: 0 0 0 4px var(--bg-primary), 0 0 0 6px var(--accent-primary) !important;
+}
+
+/* Form Elements */
+.form-input:focus,
+.form-textarea:focus {
+    border-color: var(--accent-primary) !important;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1) !important;
+}
+
+/* ========================================
+   4. ACCESSIBILITY & CONTRAST
+   ======================================== */
+
+/* Focus States */
+.nav-link:focus,
+.btn:focus,
+.theme-btn:focus,
+.social-link:focus,
+.form-input:focus,
+.form-textarea:focus {
+    outline: 3px solid var(--accent-primary) !important;
+    outline-offset: 2px !important;
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --accent-primary: #A78BFA;  /* Lighter purple for better contrast */
+        --text-primary: #FFFFFF;  /* Pure white */
+        --border-primary: #8B5CF6; /* Stronger border */
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ========================================
+   5. RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 768px) {
+    :root {
+        --shadow-purple: 0 4px 16px rgba(139, 92, 246, 0.1);
+    }
+}
+
+@media (max-width: 480px) {
+    :root {
+        --gradient-primary: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 100%);
+        --gradient-text: linear-gradient(135deg, #F8FAFC 0%, #8B5CF6 100%);
+    }
+}

@@ -1,0 +1,391 @@
+/* Dark Premium Glass Theme - Modern Glassmorphism Design */
+
+/* ========================================
+   THEME 3: DARK PREMIUM GLASS
+   ======================================== */
+
+[data-theme="dark-glass"] {
+    /* Color Palette - Dark Premium Glass */
+    --bg-primary: #0B0F19;           /* Deep black */
+    --bg-secondary: #111827;          /* Glass dark panels */
+    --bg-tertiary: #1A1F2E;          /* Darker surfaces */
+    --bg-accent: #0B0F19;           /* Background for accents */
+    
+    --surface-primary: rgba(17, 24, 39, 0.8);         /* Glass surface */
+    --surface-secondary: rgba(17, 24, 39, 0.6);       /* Lighter glass */
+    --surface-tertiary: rgba(17, 24, 39, 0.9);      /* Heavier glass */
+    --surface-overlay: rgba(59, 130, 246, 0.1); /* Blue overlay */
+    
+    /* Text Colors */
+    --text-primary: #F8FAFC;         /* Soft white */
+    --text-secondary: #94A3B8;       /* Cool gray */
+    --text-tertiary: #64748B;       /* Muted gray */
+    --text-muted: #475569;          /* Darker muted */
+    --text-disabled: #1E293B;        /* Disabled text */
+    
+    /* Accent Colors */
+    --accent-primary: #3B82F6;        /* Electric blue */
+    --accent-primary-hover: #2563EB;   /* Brighter blue */
+    --accent-primary-active: #1D4ED8;  /* Active electric blue */
+    --accent-secondary: #8B5CF6;      /* Purple accent */
+    --accent-secondary-hover: #7C3AED; /* Darker purple */
+    --accent-tertiary: #60A5FA;      /* Light blue accent */
+    --accent-tertiary-hover: #3B82F6; /* Electric blue */
+    
+    /* Border Colors */
+    --border-primary: rgba(59, 130, 246, 0.2);        /* Translucent blue */
+    --border-secondary: rgba(139, 92, 246, 0.3);       /* Translucent purple */
+    --border-tertiary: rgba(17, 24, 39, 0.5);       /* Dark translucent */
+    --border-accent: #3B82F6;          /* Electric blue borders */
+    --border-focus: #60A5FA;          /* Light blue focus */
+    
+    /* Shadow Colors */
+    --shadow-sm: 0 1px 2px 0 rgba(59, 130, 246, 0.15);
+    --shadow-md: 0 4px 6px -1px rgba(59, 130, 246, 0.2), 0 2px 4px -1px rgba(59, 130, 246, 0.15);
+    --shadow-lg: 0 10px 15px -3px rgba(59, 130, 246, 0.25), 0 4px 6px -2px rgba(59, 130, 246, 0.2);
+    --shadow-xl: 0 20px 25px -5px rgba(59, 130, 246, 0.3), 0 10px 10px -5px rgba(59, 130, 246, 0.25);
+    --shadow-2xl: 0 25px 50px -12px rgba(59, 130, 246, 0.4);
+    --shadow-glass: 0 8px 32px rgba(59, 130, 246, 0.2);
+    --shadow-glow: 0 0 20px rgba(59, 130, 246, 0.3);
+    
+    /* Gradient Colors */
+    --gradient-primary: linear-gradient(135deg, #3B82F6 0%, #2563EB 50%, #1D4ED8 100%);
+    --gradient-secondary: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 50%, #6D28D9 100%);
+    --gradient-tertiary: linear-gradient(135deg, #60A5FA 0%, #3B82F6 50%, #2563EB 100%);
+    --gradient-surface: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(59, 130, 246, 0.02) 100%);
+    --gradient-text: linear-gradient(135deg, #F8FAFC 0%, #3B82F6 50%, #8B5CF6 100%);
+    --gradient-glass: linear-gradient(135deg, 
+        rgba(17, 24, 39, 0.9) 0%, 
+        rgba(59, 130, 246, 0.1) 50%, 
+        rgba(17, 24, 39, 0.9) 100%);
+    
+    /* Glass Effects */
+    --glass-blur: blur(10px) saturate(180%);
+    --glass-backdrop: blur(20px) saturate(180%);
+    --glass-border: 1px solid rgba(59, 130, 246, 0.2);
+    --glass-shadow: 0 8px 32px rgba(59, 130, 246, 0.15);
+    
+    /* Glow Effects */
+    --glow-primary: 0 0 20px rgba(59, 130, 246, 0.4);
+    --glow-secondary: 0 0 15px rgba(139, 92, 246, 0.3);
+    --glow-tertiary: 0 0 10px rgba(96, 165, 250, 0.5);
+    
+    /* Status Colors */
+    --success: #10B981;
+    --success-hover: #059669;
+    --warning: #F59E0B;
+    --warning-hover: #D97706;
+    --error: #EF4444;
+    --error-hover: #DC2626;
+    --info: #3B82F6;
+    --info-hover: #2563EB;
+}
+
+/* ========================================
+   COMPONENT STYLING - DARK GLASS
+   ======================================== */
+
+/* Glass Base Styles */
+[data-theme="dark-glass"] .glass-panel {
+    background: var(--gradient-glass) !important;
+    backdrop-filter: var(--glass-backdrop) !important;
+    border: var(--glass-border) !important;
+    box-shadow: var(--glass-shadow) !important;
+    border-radius: 16px;
+}
+
+/* Navigation Bar */
+[data-theme="dark-glass"] .navbar {
+    background: var(--gradient-glass) !important;
+    backdrop-filter: var(--glass-backdrop) !important;
+    border-bottom: var(--glass-border) !important;
+    box-shadow: var(--shadow-glass) !important;
+}
+
+[data-theme="dark-glass"] .nav-link {
+    color: var(--text-secondary) !important;
+    font-weight: 500;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark-glass"] .nav-link:hover,
+[data-theme="dark-glass"] .nav-link.active {
+    color: var(--accent-primary) !important;
+    background: var(--surface-overlay) !important;
+    text-shadow: 0 0 10px var(--glow-primary);
+}
+
+[data-theme="dark-glass"] .nav-link::after {
+    background: var(--gradient-primary) !important;
+    box-shadow: var(--glow-primary);
+}
+
+[data-theme="dark-glass"] .theme-btn {
+    background: var(--surface-overlay) !important;
+    border: var(--glass-border) !important;
+    color: var(--accent-primary) !important;
+    backdrop-filter: var(--glass-blur);
+}
+
+[data-theme="dark-glass"] .theme-btn:hover {
+    background: var(--accent-primary) !important;
+    color: var(--bg-primary) !important;
+    box-shadow: var(--shadow-glow) !important;
+    transform: translateY(-2px) scale(1.05);
+}
+
+/* Hero Section */
+[data-theme="dark-glass"] .hero {
+    background: linear-gradient(135deg, 
+        var(--bg-primary) 0%, 
+        var(--bg-secondary) 50%, 
+        var(--bg-tertiary) 100%) !important;
+    position: relative;
+    overflow: hidden;
+}
+
+[data-theme="dark-glass"] .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 50% 50%, 
+        rgba(59, 130, 246, 0.1) 0%, 
+        transparent 70%);
+    pointer-events: none;
+}
+
+[data-theme="dark-glass"] .hero-title {
+    background: var(--gradient-text) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    text-shadow: 0 2px 4px rgba(59, 130, 246, 0.3) !important;
+}
+
+[data-theme="dark-glass"] .hero-subtitle {
+    color: var(--accent-primary) !important;
+    font-weight: 600;
+    text-shadow: 0 0 10px var(--glow-primary);
+}
+
+[data-theme="dark-glass"] .hero-description {
+    color: var(--text-secondary) !important;
+    line-height: 1.7;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Cards & Components */
+[data-theme="dark-glass"] .project-card,
+[data-theme="dark-glass"] .skill-card,
+[data-theme="dark-glass"] .timeline-content {
+    background: var(--gradient-glass) !important;
+    backdrop-filter: var(--glass-backdrop) !important;
+    border: var(--glass-border) !important;
+    box-shadow: var(--shadow-glass) !important;
+    position: relative;
+}
+
+[data-theme="dark-glass"] .project-card::before,
+[data-theme="dark-glass"] .skill-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, 
+        transparent 0%, 
+        rgba(59, 130, 246, 0.05) 50%, 
+        transparent 100%);
+    border-radius: 16px;
+    pointer-events: none;
+}
+
+[data-theme="dark-glass"] .project-card:hover {
+    border-color: var(--accent-primary) !important;
+    box-shadow: var(--shadow-glow) !important;
+    transform: translateY(-8px) scale(1.02);
+}
+
+[data-theme="dark-glass"] .project-card:hover::before {
+    background: linear-gradient(135deg, 
+        transparent 0%, 
+        rgba(59, 130, 246, 0.1) 50%, 
+        transparent 100%);
+}
+
+[data-theme="dark-glass"] .project-tag {
+    color: var(--accent-primary) !important;
+    border-color: var(--accent-primary) !important;
+    background: var(--surface-overlay) !important;
+    backdrop-filter: var(--glass-blur);
+}
+
+[data-theme="dark-glass"] .project-card:hover .project-tag {
+    background: var(--accent-primary) !important;
+    color: var(--bg-primary) !important;
+    box-shadow: var(--glow-tertiary);
+}
+
+/* Buttons */
+[data-theme="dark-glass"] .btn-primary {
+    background: var(--gradient-primary) !important;
+    color: var(--bg-primary) !important;
+    border: var(--glass-border) !important;
+    box-shadow: var(--shadow-glow) !important;
+    backdrop-filter: var(--glass-blur);
+    position: relative;
+    overflow: hidden;
+}
+
+[data-theme="dark-glass"] .btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, 
+        transparent 0%, 
+        rgba(96, 165, 250, 0.2) 50%, 
+        transparent 100%);
+    pointer-events: none;
+}
+
+[data-theme="dark-glass"] .btn-primary:hover {
+    background: var(--gradient-tertiary) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+    box-shadow: var(--shadow-xl) !important;
+}
+
+[data-theme="dark-glass"] .btn-secondary {
+    background: var(--surface-overlay) !important;
+    color: var(--accent-secondary) !important;
+    border: var(--glass-border) !important;
+    backdrop-filter: var(--glass-blur);
+}
+
+[data-theme="dark-glass"] .btn-secondary:hover {
+    background: var(--accent-secondary) !important;
+    color: var(--bg-primary) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+    box-shadow: var(--shadow-glow) !important;
+}
+
+/* Stats */
+[data-theme="dark-glass"] .stat-number {
+    color: var(--accent-primary) !important;
+    text-shadow: 0 0 10px var(--glow-primary);
+}
+
+[data-theme="dark-glass"] .stat-label {
+    color: var(--text-secondary) !important;
+}
+
+/* Social Links */
+[data-theme="dark-glass"] .social-link {
+    background: var(--surface-overlay) !important;
+    border: var(--glass-border) !important;
+    color: var(--accent-primary) !important;
+    backdrop-filter: var(--glass-blur);
+}
+
+[data-theme="dark-glass"] .social-link:hover {
+    background: var(--accent-primary) !important;
+    color: var(--bg-primary) !important;
+    box-shadow: var(--shadow-glow) !important;
+    transform: translateY(-3px) scale(1.05);
+}
+
+/* Timeline */
+[data-theme="dark-glass"] .timeline-marker {
+    background: var(--accent-primary) !important;
+    box-shadow: var(--shadow-glow) !important;
+    border: 2px solid var(--bg-primary);
+}
+
+[data-theme="dark-glass"] .timeline-content::before {
+    border-left-color: var(--border-primary);
+}
+
+/* Form Elements */
+[data-theme="dark-glass"] .form-input,
+[data-theme="dark-glass"] .form-textarea {
+    background: var(--gradient-glass) !important;
+    backdrop-filter: var(--glass-backdrop) !important;
+    border: var(--glass-border) !important;
+    color: var(--text-primary) !important;
+}
+
+[data-theme="dark-glass"] .form-input:focus,
+[data-theme="dark-glass"] .form-textarea:focus {
+    border-color: var(--accent-primary) !important;
+    box-shadow: var(--shadow-glow) !important;
+    background: var(--surface-primary) !important;
+}
+
+/* Sections */
+[data-theme="dark-glass"] .section {
+    background: var(--bg-primary) !important;
+}
+
+[data-theme="dark-glass"] .section-alt {
+    background: var(--bg-secondary) !important;
+}
+
+/* Floating Elements */
+[data-theme="dark-glass"] .floating-element {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Focus States */
+[data-theme="dark-glass"] .nav-link:focus,
+[data-theme="dark-glass"] .btn:focus,
+[data-theme="dark-glass"] .theme-btn:focus,
+[data-theme="dark-glass"] .social-link:focus,
+[data-theme="dark-glass"] .form-input:focus,
+[data-theme="dark-glass"] .form-textarea:focus {
+    outline: 2px solid var(--accent-tertiary) !important;
+    outline-offset: 2px !important;
+    box-shadow: var(--glow-tertiary) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    [data-theme="dark-glass"] {
+        --shadow-glass: 0 4px 16px rgba(59, 130, 246, 0.15);
+        --glass-backdrop: blur(15px) saturate(180%);
+    }
+}
+
+@media (max-width: 480px) {
+    [data-theme="dark-glass"] {
+        --gradient-primary: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+        --gradient-text: linear-gradient(135deg, #F8FAFC 0%, #3B82F6 100%);
+        --glass-backdrop: blur(12px) saturate(180%);
+    }
+}
+
+/* Performance Optimizations */
+[data-theme="dark-glass"] * {
+    will-change: transform, background, backdrop-filter;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    [data-theme="dark-glass"] {
+        --glass-backdrop: blur(5px) saturate(180%);
+    }
+    
+    [data-theme="dark-glass"] .floating-element {
+        animation: none;
+    }
+}

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Senior Full Stack Developer | Professional Portfolio</title>
+    <meta name="description" content="Senior Full Stack Developer crafting innovative digital experiences with modern web technologies. Expert in React, Node.js, and scalable architectures.">
+    <meta name="keywords" content="Full Stack Developer, React, Node.js, TypeScript, Web Development, Software Engineer">
+    <meta name="author" content="Your Name">
+    <meta property="og:title" content="Your Name - Senior Full Stack Developer">
+    <meta property="og:description" content="Crafting Digital Experiences with Purpose">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourportfolio.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Your Name - Senior Full Stack Developer">
+    <meta name="twitter:description" content="Crafting Digital Experiences with Purpose">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Include existing theme system -->
+    <link rel="stylesheet" href="themes/minimal-blue-theme.css">
+    <link rel="stylesheet" href="themes/luxury-beige-theme.css">
+    <link rel="stylesheet" href="themes/dark-glass-theme.css">
+    <link rel="stylesheet" href="purple-theme.css">
+    <link rel="stylesheet" href="ui-improvements.css">
+    <link rel="stylesheet" href="gradient-utilities.css">
+    
+    <!-- Enhanced home page styles -->
+    <style>
+        /* Enhanced hero section */
+        .enhanced-hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content-wrapper {
+            max-width: 1200px;
+            text-align: center;
+            z-index: 2;
+        }
+        
+        .hero-main-content {
+            background: var(--gradient-primary);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: var(--shadow-xl);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-intro {
+            margin-bottom: 2rem;
+        }
+        
+        .hero-headline {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            color: #FFFFFF;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero-subheadline {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2rem;
+        }
+        
+        /* Social proof section */
+        .social-proof {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+        
+        .social-proof-item {
+            background: var(--surface-primary);
+            border: 1px solid var(--border-primary);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .social-proof-item:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-primary);
+        }
+        
+        .social-proof-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--accent-primary);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        
+        .social-proof-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        
+        /* CTA section */
+        .cta-section {
+            margin: 3rem 0;
+        }
+        
+        .cta-container {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .cta-primary {
+            background: var(--gradient-primary);
+            color: #FFFFFF;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-primary:hover {
+            background: var(--gradient-secondary);
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .cta-secondary {
+            background: transparent;
+            color: var(--accent-primary);
+            border: 2px solid var(--accent-primary);
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-secondary:hover {
+            background: var(--accent-primary);
+            color: #FFFFFF;
+            transform: translateY(-2px) scale(1.02);
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .hero-main-content {
+                padding: 2rem;
+            }
+            
+            .hero-headline {
+                font-size: clamp(2rem, 4vw, 3rem);
+            }
+            
+            .social-proof {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+                margin: 2rem 0;
+            }
+            
+            .cta-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Enhanced Hero Section -->
+    <section class="enhanced-hero">
+        <div class="hero-content-wrapper">
+            <div class="hero-main-content">
+                <div class="hero-intro">
+                    <h1 class="hero-headline">Transforming Ideas Into Digital Reality</h1>
+                    <p class="hero-subheadline">Senior Full Stack Developer | Building Scalable Solutions</p>
+                </div>
+                
+                <!-- Social Proof Section -->
+                <div class="social-proof">
+                    <div class="social-proof-item">
+                        <div class="social-proof-number">8+</div>
+                        <div class="social-proof-label">Years Experience</div>
+                    </div>
+                    <div class="social-proof-item">
+                        <div class="social-proof-number">50+</div>
+                        <div class="social-proof-label">Projects Delivered</div>
+                    </div>
+                    <div class="social-proof-item">
+                        <div class="social-proof-number">15+</div>
+                        <div class="social-proof-label">Tech Stack</div>
+                    </div>
+                    <div class="social-proof-item">
+                        <div class="social-proof-number">100%</div>
+                        <div class="social-proof-label">Client Satisfaction</div>
+                    </div>
+                </div>
+                
+                <!-- CTA Section -->
+                <div class="cta-section">
+                    <div class="cta-container">
+                        <a href="#projects" class="cta-primary">View My Work</a>
+                        <a href="#contact" class="cta-secondary">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation to existing sections -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home" class="logo-text">
+                    <span class="logo-initial">Y</span>
+                    <span class="logo-full">Your Name</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Include existing sections -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Learn more about my background and expertise</p>
+            </div>
+            <!-- Copy your existing about section content here -->
+        </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Explore my recent work and case studies</p>
+            </div>
+            <!-- Copy your existing projects section content here -->
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <p class="section-subtitle">Technical skills and professional competencies</p>
+            </div>
+            <!-- Copy your existing skills section content here -->
+        </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss your next project</p>
+            </div>
+            <!-- Copy your existing contact section content here -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a></li>
+                        <li><a href="https://github.com/yourusername" target="_blank">GitHub</a></li>
+                        <li><a href="mailto:your.email@example.com">Email</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resume.pdf" download>Download Resume</a></li>
+                        <li><a href="#projects">View Portfolio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Your Name. All rights reserved.</p>
+                <p>Built with <span class="heart">❤️</span> using modern web technologies</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="theme-manager.js"></script>
+    <script src="gradient-utilities.js"></script>
+</body>
+</html>

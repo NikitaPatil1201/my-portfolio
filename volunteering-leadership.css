@@ -1,0 +1,225 @@
+/* Volunteering and Leadership Section Styles */
+
+/* ========================================
+   VOLUNTEERING & LEADERSHIP SECTION
+   ======================================== */
+
+.volunteering-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.volunteer-item {
+    background: var(--surface-primary, #FFFFFF);
+    border: 1px solid var(--border-primary, #E2E8F0);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.volunteer-item:hover {
+    border-color: var(--accent-primary, #2563EB);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.volunteer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.volunteer-role {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary, #0F172A);
+    margin: 0;
+}
+
+.volunteer-org {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.org-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--accent-primary, #2563EB);
+    background: var(--bg-tertiary, #F1F5F9);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+}
+
+.org-period {
+    font-size: 1rem;
+    color: var(--text-secondary, #64748B);
+    background: var(--bg-secondary, #1E293B);
+    padding: 0.25rem 0.75rem;
+    border-radius: 6px;
+}
+
+.volunteer-details {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.volunteer-details li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.75rem;
+    line-height: 1.6;
+    color: var(--text-secondary, #64748B);
+}
+
+.volunteer-details li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    top: 0.6rem;
+    color: var(--accent-primary, #2563EB);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* ========================================
+   THEME ADAPTATIONS
+   ======================================== */
+
+/* Minimal Blue Theme */
+[data-theme="minimal-blue"] .volunteer-item {
+    background: var(--surface-primary, #FFFFFF);
+    border-color: var(--border-primary, #E2E8F0);
+}
+
+[data-theme="minimal-blue"] .volunteer-item:hover {
+    border-color: var(--accent-primary, #2563EB);
+    box-shadow: var(--shadow-blue);
+}
+
+[data-theme="minimal-blue"] .org-name {
+    color: var(--accent-primary, #2563EB);
+    background: var(--bg-tertiary, #F1F5F9);
+}
+
+[data-theme="minimal-blue"] .volunteer-details li::before {
+    color: var(--accent-primary, #2563EB);
+}
+
+/* Luxury Beige Theme */
+[data-theme="luxury-beige"] .volunteer-item {
+    background: var(--surface-primary, #FFFDF9);
+    border-color: var(--border-primary, #E5E7EB);
+}
+
+[data-theme="luxury-beige"] .volunteer-item:hover {
+    border-color: var(--accent-secondary, #C9A227);
+    box-shadow: var(--shadow-gold);
+}
+
+[data-theme="luxury-beige"] .org-name {
+    color: var(--accent-secondary, #C9A227);
+    background: var(--bg-tertiary, #F5E6D3);
+}
+
+[data-theme="luxury-beige"] .volunteer-details li::before {
+    color: var(--accent-secondary, #C9A227);
+}
+
+/* Dark Glass Theme */
+[data-theme="dark-glass"] .volunteer-item {
+    background: var(--surface-primary, rgba(17, 24, 39, 0.8));
+    border: var(--border-primary, rgba(59, 130, 246, 0.2));
+    backdrop-filter: blur(10px) saturate(180%);
+}
+
+[data-theme="dark-glass"] .volunteer-item:hover {
+    border-color: var(--accent-primary, #3B82F6);
+    box-shadow: var(--shadow-glow);
+}
+
+[data-theme="dark-glass"] .org-name {
+    color: var(--accent-primary, #3B82F6);
+    background: var(--surface-overlay, rgba(59, 130, 246, 0.1));
+}
+
+[data-theme="dark-glass"] .volunteer-details li::before {
+    color: var(--accent-primary, #3B82F6);
+}
+
+/* Purple Theme */
+[data-theme="purple"] .volunteer-item {
+    background: var(--surface-primary, #FFFFFF);
+    border-color: var(--border-primary, #3A3A6E);
+}
+
+[data-theme="purple"] .volunteer-item:hover {
+    border-color: var(--accent-primary, #8B5CF6);
+    box-shadow: var(--shadow-purple);
+}
+
+[data-theme="purple"] .org-name {
+    color: var(--accent-primary, #8B5CF6);
+    background: var(--bg-tertiary, #2D2D5E);
+}
+
+[data-theme="purple"] .volunteer-details li::before {
+    color: var(--accent-primary, #8B5CF6);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 768px) {
+    .volunteering-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .volunteer-item {
+        padding: 1.5rem;
+    }
+    
+    .volunteer-role {
+        font-size: 1.25rem;
+    }
+    
+    .volunteer-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .volunteering-grid {
+        gap: 1rem;
+    }
+    
+    .volunteer-item {
+        padding: 1rem;
+    }
+    
+    .volunteer-role {
+        font-size: 1.125rem;
+    }
+    
+    .org-name {
+        font-size: 1.125rem;
+        padding: 0.4rem 0.8rem;
+    }
+    
+    .org-period {
+        font-size: 0.875rem;
+        padding: 0.2rem 0.6rem;
+    }
+}

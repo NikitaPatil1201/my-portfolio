@@ -1,0 +1,307 @@
+/* Luxury Editorial Beige Theme - Premium High-End Design */
+
+/* ========================================
+   THEME 2: LUXURY EDITORIAL BEIGE
+   ======================================== */
+
+[data-theme="luxury-beige"] {
+    /* Color Palette - Luxury Editorial Beige */
+    --bg-primary: #F7F3EE;           /* Warm beige */
+    --bg-secondary: #FFFDF9;          /* Soft ivory cards */
+    --bg-tertiary: #F5E6D3;          /* Warm beige surfaces */
+    --bg-accent: #F7F3EE;           /* Background for accents */
+    
+    --surface-primary: #FFFDF9;         /* Ivory card surfaces */
+    --surface-secondary: #F7F3EE;       /* Beige surfaces */
+    --surface-tertiary: #F5E6D3;      /* Warm beige surfaces */
+    --surface-overlay: rgba(201, 162, 39, 0.03); /* Gold overlay */
+    
+    /* Text Colors */
+    --text-primary: #1F2937;         /* Charcoal black */
+    --text-secondary: #6B7280;       /* Muted brown gray */
+    --text-tertiary: #9CA3AF;       /* Light brown */
+    --text-muted: #D4A574;          /* Warm muted brown */
+    --text-disabled: #A8A29E;        /* Disabled brown */
+    
+    /* Accent Colors */
+    --accent-primary: #111827;        /* Rich black */
+    --accent-primary-hover: #000000;    /* Pure black hover */
+    --accent-primary-active: #2D3748;   /* Active black */
+    --accent-secondary: #C9A227;      /* Elegant gold */
+    --accent-secondary-hover: #B1890C;  /* Darker gold */
+    --accent-tertiary: #A78BFA;      /* Purple accent */
+    --accent-tertiary-hover: #8B5CF6; /* Lighter purple */
+    
+    /* Border Colors */
+    --border-primary: #E5E7EB;        /* Soft warm gray */
+    --border-secondary: #D4A574;       /* Brown borders */
+    --border-tertiary: #F5E6D3;       /* Beige borders */
+    --border-accent: #C9A227;          /* Gold borders */
+    --border-focus: #A78BFA;           /* Purple focus */
+    
+    /* Shadow Colors */
+    --shadow-sm: 0 1px 2px 0 rgba(201, 162, 39, 0.08);
+    --shadow-md: 0 4px 6px -1px rgba(201, 162, 39, 0.12), 0 2px 4px -1px rgba(201, 162, 39, 0.08);
+    --shadow-lg: 0 10px 15px -3px rgba(201, 162, 39, 0.15), 0 4px 6px -2px rgba(201, 162, 39, 0.12);
+    --shadow-xl: 0 20px 25px -5px rgba(201, 162, 39, 0.18), 0 10px 10px -5px rgba(201, 162, 39, 0.15);
+    --shadow-2xl: 0 25px 50px -12px rgba(201, 162, 39, 0.2);
+    --shadow-gold: 0 8px 32px rgba(201, 162, 39, 0.12);
+    
+    /* Gradient Colors */
+    --gradient-primary: linear-gradient(135deg, #111827 0%, #2D3748 50%, #4A5568 100%);
+    --gradient-secondary: linear-gradient(135deg, #C9A227 0%, #B1890C 50%, #92400E 100%);
+    --gradient-tertiary: linear-gradient(135deg, #A78BFA 0%, #8B5CF6 50%, #7C3AED 100%);
+    --gradient-surface: linear-gradient(135deg, rgba(201, 162, 39, 0.03) 0%, rgba(201, 162, 39, 0.01) 100%);
+    --gradient-text: linear-gradient(135deg, #1F2937 0%, #C9A227 50%, #A78BFA 100%);
+    
+    /* Typography Colors */
+    --font-serif: 'Playfair Display', 'Georgia', serif;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    
+    /* Status Colors */
+    --success: #10B981;
+    --success-hover: #059669;
+    --warning: #F59E0B;
+    --warning-hover: #D97706;
+    --error: #EF4444;
+    --error-hover: #DC2626;
+    --info: #3B82F6;
+    --info-hover: #2563EB;
+}
+
+/* ========================================
+   COMPONENT STYLING - LUXURY BEIGE
+   ======================================== */
+
+/* Typography - Editorial Style */
+[data-theme="luxury-beige"] .hero-title,
+[data-theme="luxury-beige"] .section-title {
+    font-family: var(--font-serif) !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+}
+
+[data-theme="luxury-beige"] .hero-subtitle,
+[data-theme="luxury-beige"] .project-title,
+[data-theme="luxury-beige"] .skill-title {
+    font-family: var(--font-sans) !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.01em !important;
+}
+
+/* Navigation Bar */
+[data-theme="luxury-beige"] .navbar {
+    background: rgba(247, 243, 238, 0.95) !important;
+    backdrop-filter: blur(20px) saturate(120%);
+    border-bottom: 1px solid var(--border-primary) !important;
+    box-shadow: 0 4px 20px rgba(201, 162, 39, 0.08) !important;
+}
+
+[data-theme="luxury-beige"] .nav-link {
+    color: var(--text-secondary) !important;
+    font-weight: 500;
+    font-family: var(--font-sans) !important;
+}
+
+[data-theme="luxury-beige"] .nav-link:hover,
+[data-theme="luxury-beige"] .nav-link.active {
+    color: var(--accent-primary) !important;
+    background: var(--surface-overlay) !important;
+}
+
+[data-theme="luxury-beige"] .nav-link::after {
+    background: var(--gradient-secondary) !important;
+}
+
+[data-theme="luxury-beige"] .theme-btn {
+    background: rgba(201, 162, 39, 0.1) !important;
+    border: 1px solid var(--accent-secondary) !important;
+    color: var(--accent-secondary) !important;
+}
+
+[data-theme="luxury-beige"] .theme-btn:hover {
+    background: var(--accent-secondary) !important;
+    color: var(--bg-primary) !important;
+    box-shadow: var(--shadow-gold) !important;
+}
+
+/* Hero Section */
+[data-theme="luxury-beige"] .hero {
+    background: linear-gradient(135deg, 
+        var(--bg-primary) 0%, 
+        var(--bg-tertiary) 50%, 
+        var(--bg-secondary) 100%) !important;
+}
+
+[data-theme="luxury-beige"] .hero-title {
+    background: var(--gradient-text) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    text-shadow: 0 2px 4px rgba(201, 162, 39, 0.1) !important;
+}
+
+[data-theme="luxury-beige"] .hero-subtitle {
+    color: var(--accent-secondary) !important;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(201, 162, 39, 0.1) !important;
+}
+
+[data-theme="luxury-beige"] .hero-description {
+    color: var(--text-secondary) !important;
+    line-height: 1.8;
+    font-family: var(--font-serif) !important;
+    font-weight: 400;
+}
+
+/* Cards & Components */
+[data-theme="luxury-beige"] .project-card,
+[data-theme="luxury-beige"] .skill-card,
+[data-theme="luxury-beige"] .timeline-content {
+    background: var(--surface-primary) !important;
+    border: 1px solid var(--border-primary) !important;
+    box-shadow: var(--shadow-md) !important;
+    border-radius: 16px;
+}
+
+[data-theme="luxury-beige"] .project-card:hover {
+    border-color: var(--accent-secondary) !important;
+    box-shadow: var(--shadow-lg) !important;
+    transform: translateY(-6px);
+}
+
+[data-theme="luxury-beige"] .project-tag {
+    color: var(--accent-primary) !important;
+    border-color: var(--accent-primary) !important;
+    background: rgba(17, 24, 39, 0.05) !important;
+    font-family: var(--font-sans) !important;
+    font-weight: 500;
+}
+
+[data-theme="luxury-beige"] .project-card:hover .project-tag {
+    background: var(--accent-primary) !important;
+    color: var(--bg-primary) !important;
+}
+
+/* Buttons */
+[data-theme="luxury-beige"] .btn-primary {
+    background: var(--gradient-secondary) !important;
+    color: var(--bg-primary) !important;
+    border: 1px solid transparent !important;
+    box-shadow: var(--shadow-gold) !important;
+    font-weight: 600;
+    font-family: var(--font-sans) !important;
+    border-radius: 12px;
+}
+
+[data-theme="luxury-beige"] .btn-primary:hover {
+    background: var(--gradient-primary) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+    box-shadow: var(--shadow-xl) !important;
+}
+
+[data-theme="luxury-beige"] .btn-secondary {
+    background: var(--bg-primary) !important;
+    color: var(--accent-primary) !important;
+    border: 1px solid var(--accent-primary) !important;
+    font-weight: 500;
+    font-family: var(--font-sans) !important;
+}
+
+[data-theme="luxury-beige"] .btn-secondary:hover {
+    background: var(--accent-primary) !important;
+    color: var(--bg-primary) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+    border-color: var(--accent-secondary);
+}
+
+/* Stats */
+[data-theme="luxury-beige"] .stat-number {
+    color: var(--accent-primary) !important;
+    font-family: var(--font-serif) !important;
+    font-weight: 700;
+}
+
+[data-theme="luxury-beige"] .stat-label {
+    color: var(--text-secondary) !important;
+    font-family: var(--font-sans) !important;
+    font-weight: 500;
+}
+
+/* Social Links */
+[data-theme="luxury-beige"] .social-link {
+    background: var(--surface-overlay) !important;
+    border: 1px solid var(--accent-secondary) !important;
+    color: var(--accent-secondary) !important;
+}
+
+[data-theme="luxury-beige"] .social-link:hover {
+    background: var(--accent-secondary) !important;
+    color: var(--bg-primary) !important;
+    box-shadow: var(--shadow-gold) !important;
+}
+
+/* Timeline */
+[data-theme="luxury-beige"] .timeline-marker {
+    background: var(--accent-secondary) !important;
+    box-shadow: 0 0 0 4px var(--bg-primary), 0 0 0 6px var(--accent-secondary) !important;
+}
+
+[data-theme="luxury-beige"] .timeline-content::before {
+    border-left-color: var(--border-primary);
+}
+
+/* Form Elements */
+[data-theme="luxury-beige"] .form-input,
+[data-theme="luxury-beige"] .form-textarea {
+    background: var(--surface-primary) !important;
+    border: 1px solid var(--border-primary) !important;
+    color: var(--text-primary) !important;
+    font-family: var(--font-sans) !important;
+}
+
+[data-theme="luxury-beige"] .form-input:focus,
+[data-theme="luxury-beige"] .form-textarea:focus {
+    border-color: var(--accent-tertiary) !important;
+    box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.1) !important;
+}
+
+/* Sections */
+[data-theme="luxury-beige"] .section {
+    background: var(--bg-primary) !important;
+}
+
+[data-theme="luxury-beige"] .section-alt {
+    background: var(--bg-tertiary) !important;
+}
+
+/* Footer */
+[data-theme="luxury-beige"] footer {
+    background: var(--bg-secondary) !important;
+    border-top: 1px solid var(--border-primary) !important;
+}
+
+/* Focus States */
+[data-theme="luxury-beige"] .nav-link:focus,
+[data-theme="luxury-beige"] .btn:focus,
+[data-theme="luxury-beige"] .theme-btn:focus,
+[data-theme="luxury-beige"] .social-link:focus,
+[data-theme="luxury-beige"] .form-input:focus,
+[data-theme="luxury-beige"] .form-textarea:focus {
+    outline: 2px solid var(--accent-tertiary) !important;
+    outline-offset: 3px !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    [data-theme="luxury-beige"] {
+        --shadow-gold: 0 4px 16px rgba(201, 162, 39, 0.08);
+    }
+}
+
+@media (max-width: 480px) {
+    [data-theme="luxury-beige"] {
+        --gradient-secondary: linear-gradient(135deg, #C9A227 0%, #B1890C 100%);
+        --gradient-text: linear-gradient(135deg, #1F2937 0%, #C9A227 100%);
+    }
+}
